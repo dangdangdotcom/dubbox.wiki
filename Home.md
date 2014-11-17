@@ -1,7 +1,3 @@
-Welcome to the dubbo!
+Welcome to the dubbox wiki!
 
-Dubbo Document & Reference Site: 
-
-English Version: [http://code.alibabatech.com/wiki/display/dubbo/Home](http://code.alibabatech.com/wiki/display/dubbo/Home) 
-
-Chinese Version: [http://code.alibabatech.com/wiki/display/dubbo/Home-zh](http://code.alibabatech.com/wiki/display/dubbo/Home-zh)
+任何人都可以自由的在此编辑内容。
