@@ -1,8 +1,8 @@
-dubbo.xml
+### dubbo.xml
 `<!--使用REST风格-->`
 `<dubbo:protocol name="rest" server="servlet"/>`
 
-application.xml
+### application.xml
     `<context-param>`
         `<param-name>contextConfigLocation</param-name>`
         `<param-value>/WEB-INF/conf/*.xml</param-value>`
@@ -28,7 +28,7 @@ application.xml
     `</servlet-mapping>`
 
 
-错误信息：
+### 错误信息：
 `2015-10-30 16:25:27 ERROR ContextLoader:336 - Context initialization failed`
 `java.lang.IncompatibleClassChangeError: Implementing class`
 	`at java.lang.ClassLoader.defineClass1(Native Method)`
