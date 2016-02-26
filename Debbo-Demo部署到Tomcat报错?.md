@@ -35,6 +35,7 @@ public class DemoProvider {
 
 
 ###本地部署dubbo provider demo报错
+不部署dubbo-demo-provider-2.8.4.war的时候，Tomcat7启动正常；
 
 但dubbo-demo->dubbo-demo-provider-2.8.4.war部署在本地tomcat7中，
 修改C:\Program Files\apache-tomcat-7.0.64\webapps\dubbo-demo-provider-2.8.4\WEB-INF\classes\META-INF\spring\dubbo-demo-provider.xml文件
@@ -342,7 +343,6 @@ java.lang.IllegalStateException: ContainerBase.addChild: start: org.apache.catal
 信息: Starting ProtocolHandler ["ajp-bio-8009"]
 二月 26, 2016 10:55:28 上午 org.apache.catalina.startup.Catalina start
 信息: Server startup in 17655 ms
-
 
 
 
