@@ -10,6 +10,7 @@ Dubbo是一个被国内很多互联网公司广泛使用的开源分布式服务
 
 ## 首页上的文档链接失效修复
 首页上的文档链接由于是http的因此直接点击无法访问，需要调整成https的
+
 [在Dubbo中开发REST风格的远程调用（RESTful Remoting）](https://dangdangdotcom.github.io/dubbox/rest.html)
 
 [在Dubbo中使用高效的Java序列化（Kryo和FST）](https://dangdangdotcom.github.io/dubbox/serialization.html)
